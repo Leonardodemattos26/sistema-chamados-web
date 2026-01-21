@@ -1,0 +1,30 @@
+.h{
+width: 244px;
+ display: flex;
+justify-content: start;
+
+}
+
+.o{
+    
+display:flex;
+    justify-content: start;
+    align-items: center;
+
+}
+
+body{
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    background-image: url("../imagem/cham.jpg");
+    height: 100px;
+    padding: 100px;
+    align-items: center;
+}
+
+body{
+ 
+    padding: 200px;
+    background-color: blueviolet;
+}

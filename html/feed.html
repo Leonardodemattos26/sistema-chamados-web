@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/ajuste.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title>Solicitação de Atendimento</title>
+</head>
+
+<body>
+
+<a href="index.html" class="btn-voltar">Voltar</a>
+
+<section>
+<button>Solicitações de Chamados</button>
+<input type="text" placeholder="Pesquisar protocolo">
+<button type="button">🔍 Pesquisar</button>
+</section>
+
+<hr>
+
+<fieldset class="jk">
+<p>Preencha os dados abaixo</p>
+
+<form method="get" action="#">
+
+<table class="op">
+<tr>
+<th>Empresa</th>
+<th>Serviço</th>
+<th>Sistema OP</th>
+</tr>
+
+<tr>
+<td>
+<select name="empresa" required>
+<option value="">Selecione</option>
+<option value="leo-tech">Leo-Tech</option>
+</select>
+</td>
+
+<td>
+<select name="servico" required>
+<option value="">Selecione</option>
+<option value="instalacao">Instalação</option>
+<option value="manutencao">Manutenção</option>
+<option value="suporte">Suporte</option>
+<option value="duvidas">Dúvidas gerais</option>
+</select>
+</td>
+
+<td>
+<select name="sistema" required>
+<option value="">Selecione</option>
+<option value="windows">Windows</option>
+<option value="linux">Linux</option>
+<option value="android">Android</option>
+</select>
+</td>
+</tr>
+</table>
+
+<p>Descreva o problema:</p>
+<textarea rows="10" cols="80" placeholder="Digite aqui" required></textarea>
+
+<br><br>
+<input type="submit" value="Salvar">
+
+</form>
+</fieldset>
+
+</body>
+</html>

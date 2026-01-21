@@ -1,0 +1,37 @@
+.lk {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #2a27ccab;
+}
+
+.lk form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.lk label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    color: #333;
+}
+
+.lk input {
+    margin-top: 5px;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.lk input:focus {
+    border-color: #6a5acd;
+    box-shadow: 0 0 5px rgba(106, 90, 205, 0.4);
+}
