@@ -14,8 +14,43 @@ width: 200px;
 
 }
 
+button :hover{
+    flex-wrap: wrap;
+}
+
 .jk{
+    
+    background-color: rgba(180, 155, 155, 0.637);
     align-items:center;
     padding: 190px;
 
+}
+header {
+  
+  color: black;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+  background-color: white
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li a {
+  display: block;
+  color:black;
+  text-decoration: none;
+  padding: 15px 20px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #3c6852;
 }
